@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddhant Badola → Perit AI — Founder's Office &amp; Special Projects</title>
+<style>
+  :root{--ink:#12161c;--dim:#5b6572;--line:#e3e7ec;--accent:#1f5f4b;--bg:#fff;--soft:#f6f8f7}
+  @media (prefers-color-scheme:dark){:root{--ink:#e8eaed;--dim:#9aa3ae;--line:#2a2f36;--accent:#5fbf9b;--bg:#101317;--soft:#171b20}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 22px 80px}
+  .eyebrow{color:var(--accent);font-weight:650;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+  h1{font-size:30px;line-height:1.22;margin:14px 0 8px;letter-spacing:-.015em}
+  .sub{color:var(--dim);margin:0 0 34px}
+  h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);margin:40px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .pair{border-left:3px solid var(--accent);padding:2px 0 2px 16px;margin:0 0 22px}
+  .pair .ask{color:var(--dim);font-size:14px;margin:0 0 6px}
+  .pair .ask b{color:var(--ink);font-weight:600}
+  .pair p{margin:0}
+  .n{font-variant-numeric:tabular-nums;font-weight:650}
+  .foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+  a{color:var(--accent)}
+  .note{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:26px 0 0;font-size:14px;color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="eyebrow">Brief prepared for Kshitij &amp; Poorva Dixit · Perit AI (YC F26)</div>
+  <h1>You are hiring for the Founder&rsquo;s Office to own special projects from first lab call to final delivery.<br>I have built the eval harnesses, dataset pipelines, and autonomous AI ops to ship them in week one.</h1>
+  <p class="sub">Siddhant Badola — Waterloo, ON. Senior AI &amp; Systems Engineer (M.Sc. CS, 9+ years shipping production systems) &amp; Founder at DISSID Labs Inc. Available immediately for full-time or fractional/contract B2B execution.</p>
+
+  <h2>Your post, and what I have actually built</h2>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;If you&rsquo;ve built RL environments, created datasets or trained models, that&rsquo;s a big plus.&rdquo;</b></p>
+    <p>I built dataset-driven LLM-as-a-Judge evaluation harnesses and paired A/B benchmark environments that lifted verified RAG recall from <span class="n">33.3%</span> to <span class="n">77.8%</span> while tracking fabrication and citation accuracy on every release. I also built <em>tokencut</em>, a two-stage semantic cache (cosine pre-filter + cross-encoder verifier) benchmarked on QQP-5000 at a <span class="n">0.7%</span> false-hit rate, and completed my M.Sc. CS thesis in Computer Vision &amp; Machine Learning (<span class="n">&gt;95%</span> accuracy across <span class="n">10,000+</span> image benchmarks, <span class="n">400%</span> on-device inference speedup in production).</p>
+  </div>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;One thing you&rsquo;ve built and how you use AI tools every day&rdquo;</b></p>
+    <p>I don&rsquo;t just use off-the-shelf assistants; I built and run my entire daily workflow on a sovereign multi-agent operating system (JARVIS + 24/7 Steam Deck edge node + Concord MCP + Orca). Every day, my agent fleet autonomously triages my inbox, researches counterparties via OSINT, verifies outbound email deliverability (MX + SMTP RCPT + catch-all control), runs 79 continuous SLA/regression checks, and routes 90% of routine token workloads to self-hosted local inference (<span class="n">llama.cpp</span> / <span class="n">Qwen</span> at <span class="n">26.75 tok/s</span>, $0 marginal cost) with policy guardrails gating every irreversible action.</p>
+  </div>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;Running GTM and talking to researchers at frontier AI labs to work out exactly what data they need &rarr; Working with our engineers to build the workflows behind it&rdquo;</b></p>
+    <p>Because I write the eval suites and the data-ingestion pipelines myself (Python, FastAPI, Pydantic, Kafka, LangGraph with SQLite checkpointing), I can sit on a call with a frontier lab researcher, diagnose whether their failure mode is word-alignment drift, multi-turn barge-in interruption, or schema corruption, and translate that into a deterministic QA spec and contributor workflow the same afternoon.</p>
+  </div>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;Getting on calls with experts, vendors and suppliers to source that data fast, at the highest quality&rdquo;</b></p>
+    <p>At SLAM Technologies / Roth IAMS, I led mobile &amp; AI systems across <span class="n">21,000+</span> facility assessments (<span class="n">139+</span> hospitals, <span class="n">71+</span> government portfolios), moving field-expert retention from <span class="n">20%</span> to <span class="n">80%</span> and supporting a <span class="n">$2M+/month</span> revenue run rate. I know how to build contributor/expert tooling and QA gates that domain experts actually finish without dropping off.</p>
+  </div>
+
+  <h2>Why I am writing to you directly</h2>
+  <p>Perit AI has already delivered <span class="n">4,000+</span> hours of speech data across <span class="n">9</span> locales and <span class="n">650</span> transcribers/aligners, launched Samvaad (<span class="n">23</span> language variants, lossless per-speaker channels), and raised an <span class="n">$11M</span> seed (YC F26). At this stage, the bottleneck between a frontier lab&rsquo;s pilot request (your 48-hour spec + 5% pilot batch promise) and scaled weekly delivery is having someone who can bridge technical ML research, engineering workflows, and vendor operations without hand-holding.</p>
+
+  <div class="note">
+    <b>One honest note on fit.</b> Your post says this role is aimed at fresh grads or people with up to a year of experience, and that you care much more about how someone works than what is on their resume. I am a senior engineer and founder with 9+ years of experience. I am not writing to chase a title or bureaucracy — I want to build in the trenches with you and Poorva, and I can plug in immediately either full-time (Canadian PR, TN-eligible) or as a zero-overhead B2B contractor via DISSID Labs Inc. to own your hardest special projects and lab deliveries from day one. If you specifically want a junior profile for this seat, a one-line &ldquo;no&rdquo; is a completely fair outcome.
+  </div>
+
+  <div class="foot">
+    <p><b>Siddhant Badola</b> · Waterloo, ON · sid@dissid.ca · siddhantbadola5@gmail.com · +1 647 861 5795<br>
+    <a href="https://github.com/sidhunt">github.com/sidhunt</a> ·
+    <a href="https://www.linkedin.com/in/sbadola5">linkedin.com/in/sbadola5</a></p>
+    <p>Prepared 2026-12-29. Every number above is measured and verifiable. This page is written specifically for Perit AI.</p>
+  </div>
+
+</div>
+</body>
+</html>
