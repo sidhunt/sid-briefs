@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddhant Badola → OneText (YC W23) — Senior AI Engineer &amp; Engineering Leader</title>
+<style>
+  :root{--ink:#12161c;--dim:#5b6572;--line:#e3e7ec;--accent:#1f5f4b;--bg:#fff;--soft:#f6f8f7}
+  @media (prefers-color-scheme:dark){:root{--ink:#e8eaed;--dim:#9aa3ae;--line:#2a2f36;--accent:#5fbf9b;--bg:#101317;--soft:#171b20}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 22px 80px}
+  .eyebrow{color:var(--accent);font-weight:650;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+  h1{font-size:30px;line-height:1.22;margin:14px 0 8px;letter-spacing:-.015em}
+  .sub{color:var(--dim);margin:0 0 34px}
+  h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);margin:40px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .pair{border-left:3px solid var(--accent);padding:2px 0 2px 16px;margin:0 0 22px}
+  .pair .ask{color:var(--dim);font-size:14px;margin:0 0 6px}
+  .pair .ask b{color:var(--ink);font-weight:600}
+  .pair p{margin:0}
+  .n{font-variant-numeric:tabular-nums;font-weight:650}
+  .foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+  a{color:var(--accent)}
+  .note{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:26px 0 0;font-size:14px;color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="eyebrow">Brief prepared for Daniel &amp; Jonathan · OneText (YC W23)</div>
+  <h1>You are building AI agents that text shoppers, navigate real stores in Playwright, and check out.<br>I have built the eval harnesses, MCP servers, and resilient browser automation to make them reliable at scale.</h1>
+  <p class="sub">Siddhant Badola — Waterloo, ON (EST / full Pacific overlap). Senior AI &amp; Systems Engineer (M.Sc. CS, 9+ years shipping production systems) &amp; Founder at DISSID Labs Inc. Available immediately for full-time or fractional/contract B2B execution.</p>
+
+  <h2>Your post, and what I have actually built</h2>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;You&rsquo;ve shipped an AI agent to real users, and you know how to measure whether it&rsquo;s getting better.&rdquo;</b></p>
+    <p>I build dataset-driven LLM-as-a-Judge evaluation harnesses and paired A/B test suites (<span class="n">Python</span>, <span class="n">TypeScript</span>, <span class="n">Zod</span>, <span class="n">Pydantic</span>) that convert live routing, tool-calling, and checkout incidents into deterministic regression gates. Across my production deployments, these harnesses lifted verified RAG recall from <span class="n">33.3%</span> to <span class="n">77.8%</span>, achieved <span class="n">100%</span> conflict-flag recall on a <span class="n">150</span>-case legal triage eval set, and held two-stage semantic cache (<em>tokencut</em>) false hits to <span class="n">0.7%</span> at <span class="n">22.7%</span> recall on QQP-5000.</p>
+  </div>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;Browser agents or browser automation, with Playwright or similar · Anything involving ISP or residential proxies, and getting automation to work reliably on real websites · An MCP server&rdquo;</b></p>
+    <p>I run my own engineering operations on a custom multi-agent system integrated with <span class="n">Playwright</span>, <span class="n">OpenCLI</span>, and <span class="n">Model Context Protocol (MCP)</span> servers. Because automated browsers silently fail on real merchant sites, I built deterministic bot-wall and sentinel verification wrappers that classify empty DOM drops vs. Cloudflare / F5 BIG-IP ASM blocks (exit-code gated) with automated fallback routing and retry recovery before any downstream step acts on bad state.</p>
+  </div>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;Own the architecture. We process tens of millions of webhooks and outbound messages per hour. Black Friday is a big deal here.&rdquo;</b></p>
+    <p>At SLAM Technologies / Roth IAMS (<span class="n">3.5+</span> years), I co-architected a schema-validated <span class="n">Kafka / TypeScript / Python / GCP</span> event-driven pipeline that replaced <span class="n">4</span>-hour batch jobs with <span class="n">&lt;3s</span> real-time updates across <span class="n">21,000+</span> enterprise and government facility assessments (<span class="n">$2M+/month</span> revenue run rate). At DISSID Labs Inc., I also shipped an event-driven POS webhook &amp; order-reconciliation service (<span class="n">TypeScript / Node.js</span>, <span class="n">FastAPI</span>, <span class="n">Zod</span>, <span class="n">Postgres / SQLite</span>) that cut order variance errors by <span class="n">72%</span> and peak-hour latency from <span class="n">3.5 min</span> to <span class="n">&lt;25 sec</span>, plus an after-hours <span class="n">Twilio SMS/Voice</span> agent that lifted capture from <span class="n">58%</span> to <span class="n">94%</span>.</p>
+  </div>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;You&rsquo;ve led an engineering team, and you still love writing code · You use AI to code every day, and you know when not to trust it.&rdquo;</b></p>
+    <p>I am a hands-on builder first. I mentored cross-functional mobile, backend, and QA engineers at Roth IAMS (driving a <span class="n">400%</span> on-device inference speedup and lifting user retention from <span class="n">20%</span> to <span class="n">80%</span>), contributed upstream bug fixes with CI coverage to <span class="n">LiteLLM</span>, and run <span class="n">79</span> continuous regression and trajectory checks on my own daily Claude Code / Codex workflows so an agent never ships an unverified claim or silent regression.</p>
+  </div>
+
+  <h2>How I would approach my first 2 weeks on OneCheckout &amp; Shopper Agents</h2>
+  <p>Your post notes that most work should be built and deployed in a week or two, with one clear owner. In week one, I would instrument a paired evaluation harness around your top failing merchant checkout flows in <span class="n">OneCheckout</span> (separating selector drift, proxy/WAF challenges, and payment-state timeouts) and ship a deterministic pre-checkout verification gate so shoppers never see a hung order.</p>
+
+  <div class="note">
+    <b>One honest note on fit &amp; setup.</b> I am based in Waterloo, ON, Canada (Eastern Time, <span class="n">5+</span> hours of daily US Pacific overlap) and hold unrestricted Canadian work authorization (TN-eligible for US roles, or zero-overhead B2B Corp-to-Corp via my Ontario corporation, <b>DISSID Labs Inc.</b>, requiring zero visa sponsorship). Whether you need a hands-on <b>Engineering Leader</b> or a <b>Senior AI Engineer</b> owning browser/SMS agents full-time — or want to test-drive me on a paid 1-to-2 week sprint first — I am ready to start immediately.
+  </div>
+
+  <div class="foot">
+    <p><b>Siddhant Badola</b> · Waterloo, ON · sid@dissid.ca · siddhantbadola5@gmail.com · +1 647 861 5795<br>
+    <a href="https://github.com/sidhunt">github.com/sidhunt</a> ·
+    <a href="https://www.linkedin.com/in/sbadola5">linkedin.com/in/sbadola5</a></p>
+    <p>Prepared 2026-12-30. Every number above is measured and verifiable. This page is written specifically for OneText.</p>
+  </div>
+
+</div>
+</body>
+</html>
