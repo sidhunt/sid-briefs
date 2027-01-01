@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddhant Badola → BinSentry — Hardware Test Fixtures, Embedded Systems &amp; Optical Sensor AI</title>
+<style>
+  :root{--ink:#12161c;--dim:#5b6572;--line:#e3e7ec;--accent:#1f5f4b;--bg:#fff;--soft:#f6f8f7}
+  @media (prefers-color-scheme:dark){:root{--ink:#e8eaed;--dim:#9aa3ae;--line:#2a2f36;--accent:#5fbf9b;--bg:#101317;--soft:#171b20}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 22px 80px}
+  .eyebrow{color:var(--accent);font-weight:650;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+  h1{font-size:30px;line-height:1.22;margin:14px 0 8px;letter-spacing:-.015em}
+  .sub{color:var(--dim);margin:0 0 34px}
+  h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);margin:40px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .pair{border-left:3px solid var(--accent);padding:2px 0 2px 16px;margin:0 0 22px}
+  .pair .ask{color:var(--dim);font-size:14px;margin:0 0 6px}
+  .pair .ask b{color:var(--ink);font-weight:600}
+  .pair p{margin:0}
+  .n{font-variant-numeric:tabular-nums;font-weight:650}
+  .foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+  a{color:var(--accent)}
+  .note{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:26px 0 0;font-size:14px;color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="eyebrow">Brief prepared for Ben Allen, Nathan Hoel &amp; BinSentry Engineering · Kitchener, ON</div>
+  <h1>You are scaling ProSense Feed &amp; ProSense HD optical sensors across 70,000+ bins.<br>I am a Waterloo-based engineer who builds R&amp;D/production hardware test fixtures, embedded C/C++ &amp; Python firmware, and 400% faster edge-vision pipelines.</h1>
+  <p class="sub">Siddhant Badola — Waterloo, ON (10 mins from your downtown Kitchener HQ). Senior Embedded, Hardware Test-Fixture &amp; AI Systems Engineer (M.Sc. CS, BrainStation PMC, 9+ years shipping production systems) &amp; Founder at DISSID Labs Inc. Available immediately for full-time (T4) or B2B contract execution.</p>
+
+  <h2>Your open Kitchener Hardware, Embedded &amp; Product needs, and what I have actually built</h2>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;Develop and build test fixtures to support production and R&amp;D systems; perform tests on prototypes to verify functionality and durability; analyze field returns&rdquo; (#342 Electronics Technician / #320 Quality Manager)</b></p>
+    <p>At DISSID Labs here in Waterloo, I invented and built our <b>Hold-and-Verify optical scan-before-shred prototype</b> (2 US provisional patents: <span class="n">64/101,388</span> &amp; <span class="n">64/102,636</span>) from schematic and breadboard to working bench hardware—integrating <span class="n">ATmega32U4</span> control firmware, <span class="n">L298N</span> dual H-bridge DC motor drives (PWM duty-clamped at <span class="n">~4.8V</span> to prevent 12V rail sag), <span class="n">ULN2003 + 28BYJ-48</span> steppers, and <span class="n">SH1106</span> SPI OLED inside custom 3D-printed <span class="n">1.2mm</span>-wall fixtures before handing off clean DFM specs to Ontario PCB partner <em>NeuronicWorks</em>. I also built automated hardware-in-the-loop (HIL) diagnostic test fixtures (<code>adc_probe</code>, <code>i2c_scan</code>, <code>pin_check</code>, <code>u4_d2_relocation</code>) and audited <span class="n">7,491</span> physical inventory SKUs (surfacing <span class="n">9</span> barcode collisions and <span class="n">22</span> unscannable items).</p>
+  </div>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;Write embedded C for microcontrollers driving our feed bin sensors; drive our embedded Linux project and write Python, C++ code supporting our HD line&rdquo; (#332 Senior Embedded Software Developer)</b></p>
+    <p>I engineered a dual-voltage (<span class="n">5V</span> <span class="n">ATmega32U4/ATmega328P</span> to <span class="n">3.3V</span> <span class="n">TYEW1S ESP8266</span>) hardware Task BUS controller over <span class="n">115200</span> baud <span class="n">UART</span> with <span class="n">1k&Omega;/2k&Omega;</span> resistive level-shifting, a <span class="n">&lt;150B</span> zero-RAM stream parser in <span class="n">C/C++17</span>, and <span class="n">EEPROM 0x5A</span> brownout state recovery—verified across simulated power cuts by automated <span class="n">C++17</span> and <span class="n">Pytest</span> runners on Linux.</p>
+  </div>
+
+  <div class="pair">
+    <p class="ask">You ask for: <b>&ldquo;Pair best-in-class optical sensors with user-friendly software and AI models (ProSense HD &amp; ProSense Feed)&rdquo; (#330 Product Manager, Milling &amp; #334 Product Manager, Devices)</b></p>
+    <p>I completed my M.Sc. in Computer Science in Optical Computer Vision &amp; Deep Learning (<span class="n">&gt;95%</span> accuracy across <span class="n">10,000+</span> image benchmarks), hold a BrainStation Product Management Certificate (<span class="n">2025</span>), and spent <span class="n">3.5+</span> years at SLAM Technologies / Roth IAMS optimizing on-device vision inference (<span class="n">400%</span> speed-up, <span class="n">60%</span> CPU reduction) and replacing <span class="n">4-hour</span> batch jobs with <span class="n">&lt;3-second</span> real-time Kafka telemetry across <span class="n">21,000+</span> facility assessments (lifting operator retention from <span class="n">20%</span> to <span class="n">80%</span> and scaling subsidiary revenue from <span class="n">$0</span> to <span class="n">~$2M/month</span>).</p>
+  </div>
+
+  <div class="note">
+    <b>Answers to your #342 application questions &amp; role flexibility:</b><br>
+    &bull; <b>Favorite test equipment brand:</b> Fluke (for rugged, repeatable DMM voltage/continuity measurements on power rails) and Tektronix/Rigol (for mixed-signal oscilloscope &amp; SPI/I2C/UART bus protocol decoding during embedded board bring-up and brownout triage).<br>
+    &bull; <b>Favorite soldering iron type:</b> Temperature-controlled direct-heated cartridge irons (Hakko FX-951 / JBC C245 style) for fast thermal recovery on ground planes and fine-pitch pads without lifting traces.<br>
+    &bull; <b>Where I fit best:</b> Whether on the bench building R&amp;D/production test fixtures (#342 / #320), writing embedded C/C++/Python sensor &amp; Linux software (#332), or owning the ProSense HD / Devices roadmap (#330 / #334), I live 10 minutes from your downtown Kitchener office and can start immediately.
+  </div>
+
+  <div class="foot">
+    <p><b>Siddhant Badola</b> · Waterloo, ON · sid@dissid.ca · siddhantbadola5@gmail.com · +1 647 861 5795<br>
+    <a href="https://github.com/sidhunt">github.com/sidhunt</a> ·
+    <a href="https://www.linkedin.com/in/sbadola5">linkedin.com/in/sbadola5</a> ·
+    <a href="https://dissid.ai/services">dissid.ai/services</a></p>
+    <p>Prepared 2026-12-31. Every number above is measured and verifiable. Written specifically for BinSentry.</p>
+  </div>
+
+</div>
+</body>
+</html>
